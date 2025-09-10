@@ -1,0 +1,20 @@
+{
+  "name": "remote-update-domain",
+  "$schema": "../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/remote-update/domain/src",
+  "prefix": "remote-update-domain",
+  "projectType": "library",
+  "tags": ["domain:remote-update", "type:domain-logic"],
+  "targets": {
+    "test": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{projectRoot}"],
+      "options": {
+        "jestConfig": "libs/remote-update/domain/jest.config.ts"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}

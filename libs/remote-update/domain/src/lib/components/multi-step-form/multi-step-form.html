@@ -1,0 +1,21 @@
+<div class="page-wrap">
+    <div class="content-row">
+        <remote-update-domain-left-menu [items]="menuItems" [currentSection]="currentSection"
+            (selectSection)="goToSection($event)">
+        </remote-update-domain-left-menu>
+        <remote-update-domain-compatibility [currentSection]="currentSection" />
+        <remote-update-domain-file-upload [currentSection]="currentSection" />
+        <remote-update-domain-manifest-information [currentSection]="currentSection" />
+    </div>
+    <div class="footer">
+        <button matFab matButton>
+            <i class="mt-150-rem icon_marina_ui_ArrowLeftOutlined" role="img" tabindex="0"
+                aria-label="Shopping Cart"></i>
+            Cancel</button>
+        <button matFab extended matButton="filled">
+            Next
+            <i class="mt-150-rem icon_marina_ui_ArrowRightOutlined" role="img" tabindex="0"
+                aria-label="Shopping Cart"></i>
+        </button>
+    </div>
+</div>

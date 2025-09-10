@@ -1,0 +1,13 @@
+<nav class="sidebar">
+    <ul class="sidebar-menu">
+        @for (item of items; track $index) {
+        <li class="menu-item" [class.active]="currentSection === item.id"
+            (click)="navigate(item.id)">
+            <span class="menu-label">{{ item.label }}</span>
+            <input type="radio" name="sidebar-radio" [value]="item.id"
+                [checked]="currentSection === item.id" class="menu-radio" />
+            <span class="custom-radio"></span>
+        </li>
+        }
+    </ul>
+</nav>

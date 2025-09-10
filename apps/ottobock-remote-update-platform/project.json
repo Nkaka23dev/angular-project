@@ -1,0 +1,119 @@
+{
+  "name": "ottobock-remote-update-platform",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/ottobock-remote-update-platform/src",
+  "tags": [
+    "type:app"
+  ],
+  "targets": {
+    "build": {
+      "executor": "@angular/build:application",
+      "outputs": [
+        "{options.outputPath}"
+      ],
+      "options": {
+        "outputPath": "dist/apps/ottobock-remote-update-platform",
+        "browser": "apps/ottobock-remote-update-platform/src/main.ts",
+        "polyfills": [
+          "zone.js"
+        ],
+        "tsConfig": "apps/ottobock-remote-update-platform/tsconfig.app.json",
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/ottobock-remote-update-platform/public"
+          }
+        ],
+        "styles": [
+          "apps/ottobock-remote-update-platform/src/styles.css",
+          "libs/shared/styles/main.css",
+          "libs/shared/styles/stylestheme.css"
+        ]
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "1mb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "4kb",
+              "maximumError": "8kb"
+            }
+          ],
+          "fileReplacements": [
+            {
+              "replace": "apps/ottobock-remote-update-platform/src/environments/environment.ts",
+              "with": "apps/ottobock-remote-update-platform/src/environments/environment.production.ts"
+            }
+          ],
+          "outputHashing": "all"
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "fileReplacements": [
+            {
+              "replace": "apps/ottobock-remote-update-platform/src/environments/environment.ts",
+              "with": "apps/ottobock-remote-update-platform/src/environments/environment.ts"
+            }
+          ]
+        }
+      },
+      "defaultConfiguration": "production"
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@angular/build:dev-server",
+      "configurations": {
+        "production": {
+          "buildTarget": "ottobock-remote-update-platform:build:production"
+        },
+        "development": {
+          "buildTarget": "ottobock-remote-update-platform:build:development"
+        }
+      },
+      "fileReplacements": [
+        {
+          "replace": "apps/ottobock-remote-update-platform/src/environments/environment.ts",
+          "with": "apps/ottobock-remote-update-platform/src/environments/environment.production.ts"
+        }
+      ],
+      "defaultConfiguration": "development"
+    },
+    "extract-i18n": {
+      "executor": "@angular/build:extract-i18n",
+      "options": {
+        "buildTarget": "ottobock-remote-update-platform:build"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "test": {
+      "executor": "@nx/vite:test",
+      "outputs": [
+        "{options.reportsDirectory}"
+      ],
+      "options": {
+        "reportsDirectory": "../../coverage/apps/ottobock-remote-update-platform"
+      }
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "options": {
+        "buildTarget": "ottobock-remote-update-platform:build",
+        "port": 4200,
+        "staticFilePath": "dist/apps/ottobock-remote-update-platform/browser",
+        "spa": true
+      }
+    }
+  }
+}

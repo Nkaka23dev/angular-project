@@ -1,0 +1,23 @@
+/* You can add global styles to this file, and also import other style files */
+/* @import 'tailwindcss'; */
+@import "@ottobock/marina-ui-design-tokens-web/styles";
+@import "@ottobock/marina-ui-design-tokens-web/tailwind";
+
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('/assets/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400, 500, 600;
+}
+
+html,
+body {
+    font-family: 'Work Sans', 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --mat-sys-brand-font-family: 'Work Sans', sans-serif;
+    --mat-sys-plain-font-family: 'Work Sans', sans-serif;
+}

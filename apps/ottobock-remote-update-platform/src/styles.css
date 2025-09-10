@@ -1,0 +1,24 @@
+/* You can add global styles to this file, and also import other style files */
+
+/*Styles are added to the global shared styles library in the libs
+ folder to be shared across different apps in the monorepo. */
+
+@font-face {
+    font-family: 'Work Sans';
+    src: url('/assets/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+    font-weight: 400 600;
+    font-style: normal;
+}
+
+html,
+body {
+    font-family: 'Work Sans', 'Roboto', sans-serif;
+}
+
+/* 
+.mat-mdc-button,
+.mat-mdc-raised-button,
+.mat-mdc-outlined-button,
+.mat-mdc-icon-button {
+    font-family: 'Work Sans', sans-serif;
+} */

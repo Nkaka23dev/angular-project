@@ -1,0 +1,7 @@
+<button 
+class="bg-action-fg-inverted pt-075-rem pb-075-rem pr-200-rem pl-200-rem flex gap-075-rem items-center text-action-fg-emphasis font-medium text-body-lg"
+(click)="handleButtonClick()"
+ >
+  @if(icon) { <i class="{{icon}} text-action-fg-emphasis size-icon-075" aria-hidden="true"></i> }
+    {{ text }}
+</button>

@@ -1,0 +1,693 @@
+@font-face {
+  font-family: 'icons-marina_ui';
+  src:  url('fonts/icons-marina_ui.eot?q0yjag');
+  src:  url('fonts/icons-marina_ui.eot?q0yjag#iefix') format('embedded-opentype'),
+    url('fonts/icons-marina_ui.ttf?q0yjag') format('truetype'),
+    url('fonts/icons-marina_ui.woff?q0yjag') format('woff'),
+    url('fonts/icons-marina_ui.svg?q0yjag#icons-marina_ui') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="icon_marina_ui_"], [class*=" icon_marina_ui_"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'icons-marina_ui' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon_marina_ui_AddFolderFilled:before {
+  content: "\e900";
+}
+.icon_marina_ui_AddFolderOutlined:before {
+  content: "\e901";
+}
+.icon_marina_ui_AIFilled:before {
+  content: "\e902";
+}
+.icon_marina_ui_AIOutlined:before {
+  content: "\e903";
+}
+.icon_marina_ui_ArrowDownFilled:before {
+  content: "\e904";
+}
+.icon_marina_ui_ArrowDownOutlined:before {
+  content: "\e905";
+}
+.icon_marina_ui_ArrowLeftFilled:before {
+  content: "\e906";
+}
+.icon_marina_ui_ArrowLeftOutlined:before {
+  content: "\e907";
+}
+.icon_marina_ui_ArrowRightFilled:before {
+  content: "\e908";
+}
+.icon_marina_ui_ArrowRightOutlined:before {
+  content: "\e909";
+}
+.icon_marina_ui_ArrowUpFilled:before {
+  content: "\e90a";
+}
+.icon_marina_ui_ArrowUpOutlined:before {
+  content: "\e90b";
+}
+.icon_marina_ui_AttachmentOutlined:before {
+  content: "\e90c";
+}
+.icon_marina_ui_Battery20Outlined:before {
+  content: "\e90d";
+}
+.icon_marina_ui_Battery40Outlined:before {
+  content: "\e90e";
+}
+.icon_marina_ui_Battery60Outlined:before {
+  content: "\e90f";
+}
+.icon_marina_ui_Battery80Outlined:before {
+  content: "\e910";
+}
+.icon_marina_ui_BatteryChargingFilled:before {
+  content: "\e911";
+}
+.icon_marina_ui_BatteryChargingOutlined:before {
+  content: "\e912";
+}
+.icon_marina_ui_BatteryFullFilled:before {
+  content: "\e913";
+}
+.icon_marina_ui_BatteryOutlined:before {
+  content: "\e914";
+}
+.icon_marina_ui_BluetoothFilled:before {
+  content: "\e915";
+}
+.icon_marina_ui_BluetoothOutlined:before {
+  content: "\e916";
+}
+.icon_marina_ui_BrokenFileFilled:before {
+  content: "\e917";
+}
+.icon_marina_ui_BrokenFileOutlined:before {
+  content: "\e918";
+}
+.icon_marina_ui_CalendarFilled:before {
+  content: "\e919";
+}
+.icon_marina_ui_CalendarOutlined:before {
+  content: "\e91a";
+}
+.icon_marina_ui_CameraFilled:before {
+  content: "\e91b";
+}
+.icon_marina_ui_CameraOutlined:before {
+  content: "\e91c";
+}
+.icon_marina_ui_CartFilled:before {
+  content: "\e91d";
+}
+.icon_marina_ui_CartOutlined:before {
+  content: "\e91e";
+}
+.icon_marina_ui_CheckContainedFilled:before {
+  content: "\e91f";
+}
+.icon_marina_ui_CheckContainedMulticolor:before {
+  content: "\e920";
+  color: #009660;
+}
+.icon_marina_ui_CheckContainedOutlined:before {
+  content: "\e921";
+}
+.icon_marina_ui_CheckFilled:before {
+  content: "\e922";
+}
+.icon_marina_ui_CheckOutlined:before {
+  content: "\e923";
+}
+.icon_marina_ui_ChevronDownFilled:before {
+  content: "\e924";
+}
+.icon_marina_ui_ChevronDownOulined:before {
+  content: "\e925";
+}
+.icon_marina_ui_ChevronLeftFilled:before {
+  content: "\e926";
+}
+.icon_marina_ui_ChevronLeftOutlined:before {
+  content: "\e927";
+}
+.icon_marina_ui_ChevronRightFilled:before {
+  content: "\e928";
+}
+.icon_marina_ui_ChevronRightOutlined:before {
+  content: "\e929";
+}
+.icon_marina_ui_ChevronUpFilled:before {
+  content: "\e92a";
+}
+.icon_marina_ui_ChevronUpOutlined:before {
+  content: "\e92b";
+}
+.icon_marina_ui_ClockFilled:before {
+  content: "\e92c";
+}
+.icon_marina_ui_ClockOutlined:before {
+  content: "\e92d";
+}
+.icon_marina_ui_CloudDownloadOutlined:before {
+  content: "\e92e";
+}
+.icon_marina_ui_CloudUploadOutlined:before {
+  content: "\e92f";
+}
+.icon_marina_ui_ConnectedFilled:before {
+  content: "\e930";
+}
+.icon_marina_ui_ConnectedOutlined:before {
+  content: "\e931";
+}
+.icon_marina_ui_CopyFilled:before {
+  content: "\e932";
+}
+.icon_marina_ui_CopyOutlined:before {
+  content: "\e933";
+}
+.icon_marina_ui_CrossContainedFilled:before {
+  content: "\e934";
+}
+.icon_marina_ui_CrossContainedMulticolor:before {
+  content: "\e935";
+  color: #960000;
+}
+.icon_marina_ui_CrossContainedOutlined:before {
+  content: "\e936";
+}
+.icon_marina_ui_CrossFilled:before {
+  content: "\e937";
+}
+.icon_marina_ui_CrossOutlined:before {
+  content: "\e938";
+}
+.icon_marina_ui_DeleteFilled:before {
+  content: "\e939";
+}
+.icon_marina_ui_DeleteOutlined:before {
+  content: "\e93a";
+}
+.icon_marina_ui_DisconnectedFilled:before {
+  content: "\e93b";
+}
+.icon_marina_ui_DisconnectedOutlined:before {
+  content: "\e93c";
+}
+.icon_marina_ui_DownloadFilled:before {
+  content: "\e93d";
+}
+.icon_marina_ui_DownloadOutlined:before {
+  content: "\e93e";
+}
+.icon_marina_ui_DragFilled:before {
+  content: "\e93f";
+}
+.icon_marina_ui_EditFilled:before {
+  content: "\e940";
+}
+.icon_marina_ui_EditOutlined:before {
+  content: "\e941";
+}
+.icon_marina_ui_ExportFilled:before {
+  content: "\e942";
+}
+.icon_marina_ui_ExportOutlined:before {
+  content: "\e943";
+}
+.icon_marina_ui_ExternalLinkFilled:before {
+  content: "\e944";
+}
+.icon_marina_ui_ExternalLinkOutlined:before {
+  content: "\e945";
+}
+.icon_marina_ui_FileFilled:before {
+  content: "\e946";
+}
+.icon_marina_ui_FileOutlined:before {
+  content: "\e947";
+}
+.icon_marina_ui_FilePDFFilled:before {
+  content: "\e948";
+}
+.icon_marina_ui_FilePDFOutlined:before {
+  content: "\e949";
+}
+.icon_marina_ui_FilterHorizontalFilled:before {
+  content: "\e94a";
+}
+.icon_marina_ui_FilterHorizontalOutlined:before {
+  content: "\e94b";
+}
+.icon_marina_ui_FilterVerticalFilled:before {
+  content: "\e94c";
+}
+.icon_marina_ui_FilterVerticalOutlined:before {
+  content: "\e94d";
+}
+.icon_marina_ui_FolderFilled:before {
+  content: "\e94e";
+}
+.icon_marina_ui_FolderOutlined:before {
+  content: "\e94f";
+}
+.icon_marina_ui_FullscreenFilled:before {
+  content: "\e950";
+}
+.icon_marina_ui_FullscreenOutlined:before {
+  content: "\e951";
+}
+.icon_marina_ui_GraphFilled:before {
+  content: "\e952";
+}
+.icon_marina_ui_GraphOutlined:before {
+  content: "\e953";
+}
+.icon_marina_ui_GridFilled:before {
+  content: "\e954";
+}
+.icon_marina_ui_GridOutlined:before {
+  content: "\e955";
+}
+.icon_marina_ui_HandOutlined:before {
+  content: "\e956";
+}
+.icon_marina_ui_HeartFilled:before {
+  content: "\e957";
+}
+.icon_marina_ui_HeartOutlined:before {
+  content: "\e958";
+}
+.icon_marina_ui_HideFilled:before {
+  content: "\e959";
+}
+.icon_marina_ui_HideOutlined:before {
+  content: "\e95a";
+}
+.icon_marina_ui_HomeFilled:before {
+  content: "\e95b";
+}
+.icon_marina_ui_HomeOutlined:before {
+  content: "\e95c";
+}
+.icon_marina_ui_InfoFilled:before {
+  content: "\e95d";
+}
+.icon_marina_ui_InfoOutlined:before {
+  content: "\e95e";
+}
+.icon_marina_ui_LinkFilled:before {
+  content: "\e95f";
+}
+.icon_marina_ui_LinkOutlined:before {
+  content: "\e960";
+}
+.icon_marina_ui_ListFilled:before {
+  content: "\e961";
+}
+.icon_marina_ui_ListOutlined:before {
+  content: "\e962";
+}
+.icon_marina_ui_LockedFilled:before {
+  content: "\e963";
+}
+.icon_marina_ui_LockedOutlined:before {
+  content: "\e964";
+}
+.icon_marina_ui_LogoutFilled:before {
+  content: "\e965";
+}
+.icon_marina_ui_LogoutOutlined:before {
+  content: "\e966";
+}
+.icon_marina_ui_MailFilled:before {
+  content: "\e967";
+}
+.icon_marina_ui_MailOutlined:before {
+  content: "\e968";
+}
+.icon_marina_ui_MapPinFilled:before {
+  content: "\e969";
+}
+.icon_marina_ui_MapPinOutlined:before {
+  content: "\e96a";
+}
+.icon_marina_ui_MedicalRisk-HighRisk:before {
+  content: "\e96b";
+  color: #9b2423;
+}
+.icon_marina_ui_MedicalRisk-LowRisk .path1:before {
+  content: "\e96c";
+  color: rgb(249, 169, 0);
+}
+.icon_marina_ui_MedicalRisk-LowRisk .path2:before {
+  content: "\e96d";
+  margin-left: -1em;
+  color: rgb(41, 47, 50);
+}
+.icon_marina_ui_MedicalRisk-LowRisk .path3:before {
+  content: "\e96e";
+  margin-left: -1em;
+  color: rgb(41, 47, 50);
+}
+.icon_marina_ui_MedicalRiskFilled:before {
+  content: "\e96f";
+}
+.icon_marina_ui_MedicalRiskOutlined:before {
+  content: "\e970";
+}
+.icon_marina_ui_MenuFilled:before {
+  content: "\e971";
+}
+.icon_marina_ui_MenuOutlined:before {
+  content: "\e972";
+}
+.icon_marina_ui_MinimizeFilled:before {
+  content: "\e973";
+}
+.icon_marina_ui_MinimizeOutlined:before {
+  content: "\e974";
+}
+.icon_marina_ui_MinusFilled:before {
+  content: "\e975";
+}
+.icon_marina_ui_MinusOutlined:before {
+  content: "\e976";
+}
+.icon_marina_ui_MoreFilled:before {
+  content: "\e977";
+}
+.icon_marina_ui_MoreOutlined:before {
+  content: "\e978";
+}
+.icon_marina_ui_MusicFilled:before {
+  content: "\e979";
+}
+.icon_marina_ui_MusicOutlined:before {
+  content: "\e97a";
+}
+.icon_marina_ui_MyoControlFilled:before {
+  content: "\e97b";
+}
+.icon_marina_ui_MyoControlOutlined:before {
+  content: "\e97c";
+}
+.icon_marina_ui_MyoFilled:before {
+  content: "\e97d";
+}
+.icon_marina_ui_MyoOutlined:before {
+  content: "\e97e";
+}
+.icon_marina_ui_PauseContainedFilled:before {
+  content: "\e97f";
+}
+.icon_marina_ui_PauseContainedOutline:before {
+  content: "\e980";
+}
+.icon_marina_ui_PauseFilled:before {
+  content: "\e981";
+}
+.icon_marina_ui_PauseOutlined:before {
+  content: "\e982";
+}
+.icon_marina_ui_Placeholder:before {
+  content: "\e983";
+}
+.icon_marina_ui_PlayContainedFilled:before {
+  content: "\e984";
+}
+.icon_marina_ui_PlayContainedOutline:before {
+  content: "\e985";
+}
+.icon_marina_ui_PlayFilled:before {
+  content: "\e986";
+}
+.icon_marina_ui_PlayOutlined:before {
+  content: "\e987";
+}
+.icon_marina_ui_PlusFilled:before {
+  content: "\e988";
+}
+.icon_marina_ui_PlusOutlined:before {
+  content: "\e989";
+}
+.icon_marina_ui_PowerFilled:before {
+  content: "\e98a";
+}
+.icon_marina_ui_PowerOutlined:before {
+  content: "\e98b";
+}
+.icon_marina_ui_PrintFilled:before {
+  content: "\e98c";
+}
+.icon_marina_ui_PrintOutlined:before {
+  content: "\e98d";
+}
+.icon_marina_ui_QuestionmarkFilled:before {
+  content: "\e98e";
+}
+.icon_marina_ui_QuestionmarkOutlined:before {
+  content: "\e98f";
+}
+.icon_marina_ui_RedoFilled:before {
+  content: "\e990";
+}
+.icon_marina_ui_RedoOutlined:before {
+  content: "\e991";
+}
+.icon_marina_ui_RefreshFilled:before {
+  content: "\e992";
+}
+.icon_marina_ui_RefreshOutlined:before {
+  content: "\e993";
+}
+.icon_marina_ui_SearchFilled:before {
+  content: "\e994";
+}
+.icon_marina_ui_SearchOutlined:before {
+  content: "\e995";
+}
+.icon_marina_ui_SettingsFilled:before {
+  content: "\e996";
+}
+.icon_marina_ui_SettingsOutlined:before {
+  content: "\e997";
+}
+.icon_marina_ui_ShareFilled:before {
+  content: "\e998";
+}
+.icon_marina_ui_ShareOutlined:before {
+  content: "\e999";
+}
+.icon_marina_ui_SoundFilled:before {
+  content: "\e99a";
+}
+.icon_marina_ui_SoundOffFilled:before {
+  content: "\e99b";
+}
+.icon_marina_ui_SoundOffOutlined .path1:before {
+  content: "\e99c";
+  color: rgb(0, 0, 0);
+}
+.icon_marina_ui_SoundOffOutlined .path2:before {
+  content: "\e99d";
+  margin-left: -1em;
+  color: rgb(41, 47, 50);
+}
+.icon_marina_ui_SoundOutlined:before {
+  content: "\e99e";
+}
+.icon_marina_ui_StepByStepOutlined:before {
+  content: "\e99f";
+}
+.icon_marina_ui_ThermoFilled:before {
+  content: "\e9a0";
+}
+.icon_marina_ui_ThermoOutlined:before {
+  content: "\e9a1";
+}
+.icon_marina_ui_TransferFilled:before {
+  content: "\e9a2";
+}
+.icon_marina_ui_TransferOutlined:before {
+  content: "\e9a3";
+}
+.icon_marina_ui_UndoFilled:before {
+  content: "\e9a4";
+}
+.icon_marina_ui_UndoOutlined:before {
+  content: "\e9a5";
+}
+.icon_marina_ui_UnlinkFilled:before {
+  content: "\e9a6";
+}
+.icon_marina_ui_UnlinkOutlined:before {
+  content: "\e9a7";
+}
+.icon_marina_ui_UnlockedFilled:before {
+  content: "\e9a8";
+}
+.icon_marina_ui_UnlockedOutlined:before {
+  content: "\e9a9";
+}
+.icon_marina_ui_UserFilled:before {
+  content: "\e9aa";
+}
+.icon_marina_ui_UserOutlined:before {
+  content: "\e9ab";
+}
+.icon_marina_ui_VisibleFilled:before {
+  content: "\e9ac";
+}
+.icon_marina_ui_VisibleOutlined:before {
+  content: "\e9ad";
+}
+.icon_marina_ui_WarningFilled .path1:before {
+  content: "\e9ae";
+  color: rgb(41, 47, 50);
+}
+.icon_marina_ui_WarningFilled .path2:before {
+  content: "\e9af";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_WarningFilled .path3:before {
+  content: "\e9b0";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_WarningOutlined:before {
+  content: "\e9b1";
+}
+.icon_marina_ui_WifiFilled:before {
+  content: "\e9b2";
+}
+.icon_marina_ui_WifiOffFilled:before {
+  content: "\e9b3";
+}
+.icon_marina_ui_WifiOffOutlined:before {
+  content: "\e9b4";
+}
+.icon_marina_ui_WifiOutlined:before {
+  content: "\e9b5";
+}
+.icon_marina_ui_XRayFilled .path1:before {
+  content: "\e9b6";
+  color: rgb(41, 47, 50);
+}
+.icon_marina_ui_XRayFilled .path2:before {
+  content: "\e9b7";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path3:before {
+  content: "\e9b8";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path4:before {
+  content: "\e9b9";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path5:before {
+  content: "\e9ba";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path6:before {
+  content: "\e9bb";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path7:before {
+  content: "\e9bc";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path8:before {
+  content: "\e9bd";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path9:before {
+  content: "\e9be";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path10:before {
+  content: "\e9bf";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path11:before {
+  content: "\e9c0";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path12:before {
+  content: "\e9c1";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path13:before {
+  content: "\e9c2";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path14:before {
+  content: "\e9c3";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path15:before {
+  content: "\e9c4";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path16:before {
+  content: "\e9c5";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path17:before {
+  content: "\e9c6";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayFilled .path18:before {
+  content: "\e9c7";
+  margin-left: -1em;
+  color: rgb(255, 255, 255);
+}
+.icon_marina_ui_XRayOutlined:before {
+  content: "\e9c8";
+}
+.icon_marina_ui_ZoomInFilled:before {
+  content: "\e9c9";
+}
+.icon_marina_ui_ZoomInOutlined:before {
+  content: "\e9ca";
+}
+.icon_marina_ui_ZoomOutFilled:before {
+  content: "\e9cb";
+}
+.icon_marina_ui_ZoomOutOutlined:before {
+  content: "\e9cc";
+}

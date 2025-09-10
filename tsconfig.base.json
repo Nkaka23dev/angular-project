@@ -1,0 +1,32 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@ottobock/libs/remote-update/remote-update/domain": [
+        "libs/libs/remote-update/remote-update/domain/src/index.ts"
+      ],
+      "@ottobock/remote-update/domain": ["libs/remote-update/domain/src/index.ts"],
+      "@ottobock/remote-update/feature-remote-update-dashboard": [
+        "libs/remote-update/feature-remote-update-dashboard/src/index.ts"
+      ],
+      "@ottobock/remote-update/feature-remote-update-details": [
+        "libs/remote-update/feature-remote-update-details/src/index.ts"
+      ],
+      "@ottobock/shared/domain": ["libs/shared/domain/src/index.ts"]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}
